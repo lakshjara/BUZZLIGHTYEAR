@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>BUZZ LIGHTYEAR</title>
+    <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <h1>BUZZ LIGHTYEAR</h1>
+
+  <img id="buzz" src="buzz1.png" width="366" height="492" alt="Buzz Lightyear">
+
+  <div>
+    <button onclick="cambiar('alasbuzz.png' ,'fondo2.jpeg')">Alas</button>
+    <button onclick="cambiar('laserbuzz.png','fondo3.jpeg')">Láser</button>
+    <button onclick="cambiar('jetpackbuzz.png','fondo4.jpeg')">Jetpack</button>
+    <button onclick="cambiar('buzzcasco2.png','fondo5.jpeg')">Casco</button>
+    <button onclick="cambiar('buzz1.png','espacio.jpeg')">Regresar</button>
+  </div>
+
+  <script>
+    function cambiar(imagen, fondo){
+      document.getElementById('buzz').src = imagen;
+      document.body.style.backgroundImage = "url('" + fondo + "')";
+    }
+  </script>
+
+</body>
+</html>

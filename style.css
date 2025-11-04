@@ -1,0 +1,29 @@
+body {
+    margin:0; text-align:center; 
+    font-family:'Times New Roman', Times, serif;
+    background-image: url("espacio.jpeg");
+    background-size: cover; background-position: center; background-repeat: no-repeat;
+    }
+
+h1 {
+  color: rgb(165, 224, 255);
+  font-size: 3rem;
+  margin: 16px 0;
+}
+
+ button{ 
+  margin:6px; 
+  padding:8px 14px; 
+  font-size:14px; 
+  border:none; 
+  border-radius:5px; 
+  cursor:pointer; }
+
+.regresar button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
